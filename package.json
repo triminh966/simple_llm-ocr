@@ -1,0 +1,64 @@
+{
+  "name": "simple_shopee_ocr",
+  "version": "0.1.0",
+  "description": "OCR pipeline for Shopee / SPX-style thermal shipping labels (A6/A7): preprocess image, call a vision LLM, return typed JSON (tracking code, order id, recipient, products, COD, weight). Consumer app passes the photo as Buffer or base64 (or data URL)—no sample images ship with this package. Default provider is Google Gemini (pass GEMINI_API_KEY as apiKey); use provider 'groq' with a Groq key for Llama vision only. Optional Groq fallback after Gemini errors: set GROQ_API_KEY or groqApiKey (disable with OCR_GROQ_FALLBACK=0). Keys always come from your app or environment—never bundled. Node 18+, ESM. Exports analyzeInvoice, preprocessInvoiceImage, parsers, and types.",
+  "license": "MIT",
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/triminh966/simple_shopee_ocr.git"
+  },
+  "keywords": [
+    "ocr",
+    "shopee",
+    "spx",
+    "shipping-label",
+    "thermal",
+    "groq",
+    "gemini",
+    "vision",
+    "llm",
+    "invoice",
+    "vietnam",
+    "typescript"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "sample": "tsx scripts/run-sample.ts",
+    "benchmark": "tsx scripts/benchmark-ocr.ts",
+    "compare": "tsx scripts/compare-providers.ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "groq-sdk": "^1.1.0",
+    "sharp": "^0.33.5",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "dotenv": "^16.4.7",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}

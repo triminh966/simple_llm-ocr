@@ -1,0 +1,12 @@
+# Source & tests (published tarball only includes dist/ via package.json "files")
+src/
+tests/
+scripts/
+
+# Tooling & env (not needed in node_modules)
+tsconfig.json
+vitest.config.ts
+.env
+.env.*
+.gitignore
+.editorconfig

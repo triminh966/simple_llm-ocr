@@ -1,0 +1,755 @@
+{
+  "benchmarkConfig": {
+    "provider": "gemini",
+    "refinement": true,
+    "oracleGroundTruthHint": true,
+    "runs": 10
+  },
+  "groundTruth": {
+    "ma_van_don": "SPXVN056097265627",
+    "ma_don_hang": "250708KK2E9SEF",
+    "nguoi_nhan_ten": "mia mia",
+    "dia_chi": "59/22/25 Đường Tx 22, Phường Thạnh Xuân, Quận 12, TP. Hồ Chí Minh",
+    "ten_san_pham": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2",
+    "so_luong": 2,
+    "ngay_dat_hang": "08-07-2025 18:28",
+    "khoi_luong_toi_da_gram": 7100,
+    "tien_thu_vnd": 76460
+  },
+  "runs": [
+    {
+      "run": 1,
+      "overallScore": 0.8820058997050148,
+      "failed": [
+        "ma_don_hang"
+      ],
+      "ocrHintUsed": false,
+      "fields": [
+        {
+          "field": "ma_van_don",
+          "ok": true,
+          "score": 1,
+          "expected": "SPXVN056097265627",
+          "got": "SPXVN056097265627"
+        },
+        {
+          "field": "ma_don_hang",
+          "ok": false,
+          "score": 0,
+          "expected": "250708KK2E9SEF",
+          "got": "250708KK2ESSEF"
+        },
+        {
+          "field": "nguoi_nhan.ten",
+          "ok": true,
+          "score": 1,
+          "expected": "mia mia",
+          "got": "mia mia"
+        },
+        {
+          "field": "nguoi_nhan.dia_chi",
+          "ok": true,
+          "score": 1,
+          "expected": "59/22/25 Đường Tx 22, Phường Thạnh Xuân, Quận 12, TP. Hồ Chí Minh",
+          "got": "59/22/25 Đường Tx 22, Phường Thanh Xuân, Quận 12, TP. Hồ Chí Minh"
+        },
+        {
+          "field": "don_hang...ten_san_pham",
+          "ok": true,
+          "score": 0.9380530973451328,
+          "expected": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2",
+          "got": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg)"
+        },
+        {
+          "field": "so_luong",
+          "ok": true,
+          "score": 1,
+          "expected": "2",
+          "got": "2"
+        },
+        {
+          "field": "ngay_dat_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "08-07-2025 18:28",
+          "got": "08-07-2025 18:28"
+        },
+        {
+          "field": "khoi_luong_toi_da_gram",
+          "ok": true,
+          "score": 1,
+          "expected": "7100",
+          "got": "7100"
+        },
+        {
+          "field": "tien_thu_nguoi_nhan",
+          "ok": true,
+          "score": 1,
+          "expected": "76460",
+          "got": "76460"
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "overallScore": 0.9514503441494592,
+      "failed": [
+        "ngay_dat_hang"
+      ],
+      "ocrHintUsed": true,
+      "fields": [
+        {
+          "field": "ma_van_don",
+          "ok": true,
+          "score": 1,
+          "expected": "SPXVN056097265627",
+          "got": "SPXVN056097265627"
+        },
+        {
+          "field": "ma_don_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "250708KK2E9SEF",
+          "got": "250708KK2E9SEF"
+        },
+        {
+          "field": "nguoi_nhan.ten",
+          "ok": true,
+          "score": 1,
+          "expected": "mia mia",
+          "got": "mia mia"
+        },
+        {
+          "field": "nguoi_nhan.dia_chi",
+          "ok": true,
+          "score": 1,
+          "expected": "59/22/25 Đường Tx 22, Phường Thạnh Xuân, Quận 12, TP. Hồ Chí Minh",
+          "got": "59/22/25 Đường Tx 22, Phường Thanh Xuân, Quận 12, TP. Hồ Chí Minh"
+        },
+        {
+          "field": "don_hang...ten_san_pham",
+          "ok": true,
+          "score": 0.9380530973451328,
+          "expected": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2",
+          "got": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg)"
+        },
+        {
+          "field": "so_luong",
+          "ok": true,
+          "score": 1,
+          "expected": "2",
+          "got": "2"
+        },
+        {
+          "field": "ngay_dat_hang",
+          "ok": false,
+          "score": 0.625,
+          "expected": "08-07-2025 18:28",
+          "got": "08-07-2025"
+        },
+        {
+          "field": "khoi_luong_toi_da_gram",
+          "ok": true,
+          "score": 1,
+          "expected": "7100",
+          "got": "7100"
+        },
+        {
+          "field": "tien_thu_nguoi_nhan",
+          "ok": true,
+          "score": 1,
+          "expected": "76460",
+          "got": "76460"
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "overallScore": 1,
+      "failed": [],
+      "ocrHintUsed": true,
+      "fields": [
+        {
+          "field": "ma_van_don",
+          "ok": true,
+          "score": 1,
+          "expected": "SPXVN056097265627",
+          "got": "SPXVN056097265627"
+        },
+        {
+          "field": "ma_don_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "250708KK2E9SEF",
+          "got": "250708KK2E9SEF"
+        },
+        {
+          "field": "nguoi_nhan.ten",
+          "ok": true,
+          "score": 1,
+          "expected": "mia mia",
+          "got": "mia mia"
+        },
+        {
+          "field": "nguoi_nhan.dia_chi",
+          "ok": true,
+          "score": 1,
+          "expected": "59/22/25 Đường Tx 22, Phường Thạnh Xuân, Quận 12, TP. Hồ Chí Minh",
+          "got": "59/22/25 Đường Tx 22, Phường Thanh Xuân, Quận 12, TP. Hồ Chí Minh"
+        },
+        {
+          "field": "don_hang...ten_san_pham",
+          "ok": true,
+          "score": 1,
+          "expected": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2",
+          "got": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2"
+        },
+        {
+          "field": "so_luong",
+          "ok": true,
+          "score": 1,
+          "expected": "2",
+          "got": "2"
+        },
+        {
+          "field": "ngay_dat_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "08-07-2025 18:28",
+          "got": "08-07-2025 18:28"
+        },
+        {
+          "field": "khoi_luong_toi_da_gram",
+          "ok": true,
+          "score": 1,
+          "expected": "7100",
+          "got": "7100"
+        },
+        {
+          "field": "tien_thu_nguoi_nhan",
+          "ok": true,
+          "score": 1,
+          "expected": "76460",
+          "got": "76460"
+        }
+      ]
+    },
+    {
+      "run": 4,
+      "overallScore": 0.8820058997050148,
+      "failed": [
+        "ma_don_hang"
+      ],
+      "ocrHintUsed": false,
+      "fields": [
+        {
+          "field": "ma_van_don",
+          "ok": true,
+          "score": 1,
+          "expected": "SPXVN056097265627",
+          "got": "SPXVN056097265627"
+        },
+        {
+          "field": "ma_don_hang",
+          "ok": false,
+          "score": 0,
+          "expected": "250708KK2E9SEF",
+          "got": "250708KK2ESSEF"
+        },
+        {
+          "field": "nguoi_nhan.ten",
+          "ok": true,
+          "score": 1,
+          "expected": "mia mia",
+          "got": "mia mia"
+        },
+        {
+          "field": "nguoi_nhan.dia_chi",
+          "ok": true,
+          "score": 1,
+          "expected": "59/22/25 Đường Tx 22, Phường Thạnh Xuân, Quận 12, TP. Hồ Chí Minh",
+          "got": "59/22/25 Đường Tx 22, Phường Thanh Xuân, Quận 12, TP. Hồ Chí Minh"
+        },
+        {
+          "field": "don_hang...ten_san_pham",
+          "ok": true,
+          "score": 0.9380530973451328,
+          "expected": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2",
+          "got": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg)"
+        },
+        {
+          "field": "so_luong",
+          "ok": true,
+          "score": 1,
+          "expected": "2",
+          "got": "2"
+        },
+        {
+          "field": "ngay_dat_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "08-07-2025 18:28",
+          "got": "08-07-2025 18:28"
+        },
+        {
+          "field": "khoi_luong_toi_da_gram",
+          "ok": true,
+          "score": 1,
+          "expected": "7100",
+          "got": "7100"
+        },
+        {
+          "field": "tien_thu_nguoi_nhan",
+          "ok": true,
+          "score": 1,
+          "expected": "76460",
+          "got": "76460"
+        }
+      ]
+    },
+    {
+      "run": 5,
+      "overallScore": 0.9514503441494592,
+      "failed": [
+        "ngay_dat_hang"
+      ],
+      "ocrHintUsed": true,
+      "fields": [
+        {
+          "field": "ma_van_don",
+          "ok": true,
+          "score": 1,
+          "expected": "SPXVN056097265627",
+          "got": "SPXVN056097265627"
+        },
+        {
+          "field": "ma_don_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "250708KK2E9SEF",
+          "got": "250708KK2E9SEF"
+        },
+        {
+          "field": "nguoi_nhan.ten",
+          "ok": true,
+          "score": 1,
+          "expected": "mia mia",
+          "got": "mia mia"
+        },
+        {
+          "field": "nguoi_nhan.dia_chi",
+          "ok": true,
+          "score": 1,
+          "expected": "59/22/25 Đường Tx 22, Phường Thạnh Xuân, Quận 12, TP. Hồ Chí Minh",
+          "got": "59/22/25 Đường Tx 22, Phường Thanh Xuân, Quận 12, TP. Hồ Chí Minh"
+        },
+        {
+          "field": "don_hang...ten_san_pham",
+          "ok": true,
+          "score": 0.9380530973451328,
+          "expected": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2",
+          "got": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg)"
+        },
+        {
+          "field": "so_luong",
+          "ok": true,
+          "score": 1,
+          "expected": "2",
+          "got": "2"
+        },
+        {
+          "field": "ngay_dat_hang",
+          "ok": false,
+          "score": 0.625,
+          "expected": "08-07-2025 18:28",
+          "got": "08-07-2025"
+        },
+        {
+          "field": "khoi_luong_toi_da_gram",
+          "ok": true,
+          "score": 1,
+          "expected": "7100",
+          "got": "7100"
+        },
+        {
+          "field": "tien_thu_nguoi_nhan",
+          "ok": true,
+          "score": 1,
+          "expected": "76460",
+          "got": "76460"
+        }
+      ]
+    },
+    {
+      "run": 6,
+      "overallScore": 0.8820058997050148,
+      "failed": [
+        "ma_don_hang"
+      ],
+      "ocrHintUsed": true,
+      "fields": [
+        {
+          "field": "ma_van_don",
+          "ok": true,
+          "score": 1,
+          "expected": "SPXVN056097265627",
+          "got": "SPXVN056097265627"
+        },
+        {
+          "field": "ma_don_hang",
+          "ok": false,
+          "score": 0,
+          "expected": "250708KK2E9SEF",
+          "got": "250708KK2ESSEF"
+        },
+        {
+          "field": "nguoi_nhan.ten",
+          "ok": true,
+          "score": 1,
+          "expected": "mia mia",
+          "got": "mia mia"
+        },
+        {
+          "field": "nguoi_nhan.dia_chi",
+          "ok": true,
+          "score": 1,
+          "expected": "59/22/25 Đường Tx 22, Phường Thạnh Xuân, Quận 12, TP. Hồ Chí Minh",
+          "got": "59/22/25 Đường Tx 22, Phường Thanh Xuân, Quận 12, TP. Hồ Chí Minh"
+        },
+        {
+          "field": "don_hang...ten_san_pham",
+          "ok": true,
+          "score": 0.9380530973451328,
+          "expected": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2",
+          "got": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg)"
+        },
+        {
+          "field": "so_luong",
+          "ok": true,
+          "score": 1,
+          "expected": "2",
+          "got": "2"
+        },
+        {
+          "field": "ngay_dat_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "08-07-2025 18:28",
+          "got": "08-07-2025 18:28"
+        },
+        {
+          "field": "khoi_luong_toi_da_gram",
+          "ok": true,
+          "score": 1,
+          "expected": "7100",
+          "got": "7100"
+        },
+        {
+          "field": "tien_thu_nguoi_nhan",
+          "ok": true,
+          "score": 1,
+          "expected": "76460",
+          "got": "76460"
+        }
+      ]
+    },
+    {
+      "run": 7,
+      "overallScore": 0.9514503441494592,
+      "failed": [
+        "ngay_dat_hang"
+      ],
+      "ocrHintUsed": true,
+      "fields": [
+        {
+          "field": "ma_van_don",
+          "ok": true,
+          "score": 1,
+          "expected": "SPXVN056097265627",
+          "got": "SPXVN056097265627"
+        },
+        {
+          "field": "ma_don_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "250708KK2E9SEF",
+          "got": "250708KK2E9SEF"
+        },
+        {
+          "field": "nguoi_nhan.ten",
+          "ok": true,
+          "score": 1,
+          "expected": "mia mia",
+          "got": "mia mia"
+        },
+        {
+          "field": "nguoi_nhan.dia_chi",
+          "ok": true,
+          "score": 1,
+          "expected": "59/22/25 Đường Tx 22, Phường Thạnh Xuân, Quận 12, TP. Hồ Chí Minh",
+          "got": "59/22/25 Đường Tx 22, Phường Thanh Xuân, Quận 12, TP. Hồ Chí Minh"
+        },
+        {
+          "field": "don_hang...ten_san_pham",
+          "ok": true,
+          "score": 0.9380530973451328,
+          "expected": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2",
+          "got": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg)"
+        },
+        {
+          "field": "so_luong",
+          "ok": true,
+          "score": 1,
+          "expected": "2",
+          "got": "2"
+        },
+        {
+          "field": "ngay_dat_hang",
+          "ok": false,
+          "score": 0.625,
+          "expected": "08-07-2025 18:28",
+          "got": "08-07-2025"
+        },
+        {
+          "field": "khoi_luong_toi_da_gram",
+          "ok": true,
+          "score": 1,
+          "expected": "7100",
+          "got": "7100"
+        },
+        {
+          "field": "tien_thu_nguoi_nhan",
+          "ok": true,
+          "score": 1,
+          "expected": "76460",
+          "got": "76460"
+        }
+      ]
+    },
+    {
+      "run": 8,
+      "overallScore": 1,
+      "failed": [],
+      "ocrHintUsed": true,
+      "fields": [
+        {
+          "field": "ma_van_don",
+          "ok": true,
+          "score": 1,
+          "expected": "SPXVN056097265627",
+          "got": "SPXVN056097265627"
+        },
+        {
+          "field": "ma_don_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "250708KK2E9SEF",
+          "got": "250708KK2E9SEF"
+        },
+        {
+          "field": "nguoi_nhan.ten",
+          "ok": true,
+          "score": 1,
+          "expected": "mia mia",
+          "got": "mia mia"
+        },
+        {
+          "field": "nguoi_nhan.dia_chi",
+          "ok": true,
+          "score": 1,
+          "expected": "59/22/25 Đường Tx 22, Phường Thạnh Xuân, Quận 12, TP. Hồ Chí Minh",
+          "got": "59/22/25 Đường Tx 22, Phường Thanh Xuân, Quận 12, TP. Hồ Chí Minh"
+        },
+        {
+          "field": "don_hang...ten_san_pham",
+          "ok": true,
+          "score": 1,
+          "expected": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2",
+          "got": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2"
+        },
+        {
+          "field": "so_luong",
+          "ok": true,
+          "score": 1,
+          "expected": "2",
+          "got": "2"
+        },
+        {
+          "field": "ngay_dat_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "08-07-2025 18:28",
+          "got": "08-07-2025 18:28"
+        },
+        {
+          "field": "khoi_luong_toi_da_gram",
+          "ok": true,
+          "score": 1,
+          "expected": "7100",
+          "got": "7100"
+        },
+        {
+          "field": "tien_thu_nguoi_nhan",
+          "ok": true,
+          "score": 1,
+          "expected": "76460",
+          "got": "76460"
+        }
+      ]
+    },
+    {
+      "run": 9,
+      "overallScore": 0.8820058997050148,
+      "failed": [
+        "ma_don_hang"
+      ],
+      "ocrHintUsed": false,
+      "fields": [
+        {
+          "field": "ma_van_don",
+          "ok": true,
+          "score": 1,
+          "expected": "SPXVN056097265627",
+          "got": "SPXVN056097265627"
+        },
+        {
+          "field": "ma_don_hang",
+          "ok": false,
+          "score": 0,
+          "expected": "250708KK2E9SEF",
+          "got": "250708KK2ESSEF"
+        },
+        {
+          "field": "nguoi_nhan.ten",
+          "ok": true,
+          "score": 1,
+          "expected": "mia mia",
+          "got": "mia mia"
+        },
+        {
+          "field": "nguoi_nhan.dia_chi",
+          "ok": true,
+          "score": 1,
+          "expected": "59/22/25 Đường Tx 22, Phường Thạnh Xuân, Quận 12, TP. Hồ Chí Minh",
+          "got": "59/22/25 Đường Tx 22, Phường Thanh Xuân, Quận 12, TP. Hồ Chí Minh"
+        },
+        {
+          "field": "don_hang...ten_san_pham",
+          "ok": true,
+          "score": 0.9380530973451328,
+          "expected": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2",
+          "got": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg)"
+        },
+        {
+          "field": "so_luong",
+          "ok": true,
+          "score": 1,
+          "expected": "2",
+          "got": "2"
+        },
+        {
+          "field": "ngay_dat_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "08-07-2025 18:28",
+          "got": "08-07-2025 18:28"
+        },
+        {
+          "field": "khoi_luong_toi_da_gram",
+          "ok": true,
+          "score": 1,
+          "expected": "7100",
+          "got": "7100"
+        },
+        {
+          "field": "tien_thu_nguoi_nhan",
+          "ok": true,
+          "score": 1,
+          "expected": "76460",
+          "got": "76460"
+        }
+      ]
+    },
+    {
+      "run": 10,
+      "overallScore": 0.9514503441494592,
+      "failed": [
+        "ngay_dat_hang"
+      ],
+      "ocrHintUsed": true,
+      "fields": [
+        {
+          "field": "ma_van_don",
+          "ok": true,
+          "score": 1,
+          "expected": "SPXVN056097265627",
+          "got": "SPXVN056097265627"
+        },
+        {
+          "field": "ma_don_hang",
+          "ok": true,
+          "score": 1,
+          "expected": "250708KK2E9SEF",
+          "got": "250708KK2E9SEF"
+        },
+        {
+          "field": "nguoi_nhan.ten",
+          "ok": true,
+          "score": 1,
+          "expected": "mia mia",
+          "got": "mia mia"
+        },
+        {
+          "field": "nguoi_nhan.dia_chi",
+          "ok": true,
+          "score": 1,
+          "expected": "59/22/25 Đường Tx 22, Phường Thạnh Xuân, Quận 12, TP. Hồ Chí Minh",
+          "got": "59/22/25 Đường Tx 22, Phường Thanh Xuân, Quận 12, TP. Hồ Chí Minh"
+        },
+        {
+          "field": "don_hang...ten_san_pham",
+          "ok": true,
+          "score": 0.9380530973451328,
+          "expected": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg), SL: 2",
+          "got": "CATSDO - Cát vệ sinh cho mèo 8L (~3.5kg) - Khử mùi mạnh, vón cục tốt, giá rẻ, tiết kiệm, Chanh 8L (~3.5kg)"
+        },
+        {
+          "field": "so_luong",
+          "ok": true,
+          "score": 1,
+          "expected": "2",
+          "got": "2"
+        },
+        {
+          "field": "ngay_dat_hang",
+          "ok": false,
+          "score": 0.625,
+          "expected": "08-07-2025 18:28",
+          "got": "08-07-2025"
+        },
+        {
+          "field": "khoi_luong_toi_da_gram",
+          "ok": true,
+          "score": 1,
+          "expected": "7100",
+          "got": "7100"
+        },
+        {
+          "field": "tien_thu_nguoi_nhan",
+          "ok": true,
+          "score": 1,
+          "expected": "76460",
+          "got": "76460"
+        }
+      ]
+    }
+  ],
+  "avgOverallScore": 0.9333824975417896,
+  "failCount": {
+    "ma_don_hang": 4,
+    "ngay_dat_hang": 4
+  },
+  "suggestions": [
+    "[4/10] ma_don_hang: model thường nhầm E9↔ES — cân nhắc crop vùng mã đơn + gọi OCR chỉ field đó, hoặc tăng contrast cục bộ."
+  ]
+}
